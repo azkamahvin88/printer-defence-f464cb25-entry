@@ -1,8 +1,8 @@
 # The Printer's Defence
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25)
-[![GitHub repo](https://img.shields.io/badge/github-azkamahvin88%2Fprinter--defence--f464cb25--entry-black)](https://github.com/azkamahvin88/printer-defence-f464cb25-entry)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-gentle-badger-68-the-printer-s-defence-f464cb25](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
+[![rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/azkamahvin88/printer-defence-f464cb25-entry/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
+[![reward](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/azkamahvin88/printer-defence-f464cb25-entry/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
 
 Entry for the make.fun bounty
 [u-gentle-badger-68-the-printer-s-defence-f464cb25](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25):
